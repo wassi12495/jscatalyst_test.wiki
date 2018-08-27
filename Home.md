@@ -2,8 +2,8 @@
 
 # Table of Contents
 
-- [Setup](/Setup)
-  - [Installation](#installation)
+- [Setup](https://github.com/wassi12495/jscatalyst_test/wiki/Setup)
+  - [Installation](https://github.com/wassi12495/jscatalyst_test/wiki/Setup#installation)
   - [Store.js](#storejs)
   - [Main.js](#mainjs)
 - [D3 Chart Documentation](#d3-chart-documentation)
