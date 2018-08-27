@@ -2,7 +2,7 @@
 
 # Table of Contents
 
-- [Setup](#setup)
+- [Setup](/Setup)
   - [Installation](#installation)
   - [Store.js](#storejs)
   - [Main.js](#mainjs)
