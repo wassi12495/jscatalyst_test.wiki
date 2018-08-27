@@ -1,1 +1,32 @@
-Welcome to the jscatalyst_test wiki!
+# JSCatalyst
+
+# Table of Contents
+
+- [Setup](#setup)
+  - [Installation](#installation)
+  - [Store.js](#storejs)
+  - [Main.js](#mainjs)
+- [D3 Chart Documentation](#d3-chart-documentation)
+  - [Universal JSCatalyst D3 Chart Attributes](#universal-jscatalyst-d3-chart-attributes)
+  - [D3BarChart](#d3barchart)
+  - [D3BubbleChart](#d3bubblechart)
+  - [D3BulletChart](#d3bulletchart)
+  - [D3BoxPlot](#d3boxplot)
+  - [D3DifferenceChart](#d3differencechart)
+  - [D3ForceGraph](#d3forcegraph)
+  - [D3GanttChart](#d3ganttchart)
+  - [D3HeatMap](#d3heatmap)
+  - [D3Histogram](#d3histogram)
+  - [D3HorizonChart](#d3horizonchart)
+  - [D3LineChart](#d3linechart)
+  - [D3ZoomableLineChart](#d3zoomablelinechart)
+  - [D3LinePlot](#d3lineplot)
+  - [D3PieChart](#d3piechart)
+  - [D3PunchCard](#d3punchcard)
+  - [D3ScatterPlot](#d3scatterplot)
+  - [D3StackedBarChart](#d3stackedbarchart)
+  - [D3StreamGraph](#d3streamgraph)
+  - [D3Sunburst](#d3sunburst)
+  - [D3TwoLinePlot](#d3twolineplot)
+  - [D3USMap](#d3usmap)
+  - [D3WorldMap](#d3worldmap)
